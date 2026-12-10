@@ -78,9 +78,6 @@ library(EnhancedVolcano)
 
 EnhancedVolcano(res, lab=rownames(res), x='log2FoldChange', y='pvalue')
 
-
-
-
 #GO/Pathway analysis
 library(clusterProfiler)
 library(org.Hs.eg.db)
