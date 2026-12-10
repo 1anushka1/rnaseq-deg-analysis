@@ -1,5 +1,5 @@
 library(DESeq2)
-library("ggplot2")
+library(ggplot2)
 counts = read.delim("https://www.ebi.ac.uk/gxa/experiments-content/E-MTAB-5244/resources/DifferentialSecondaryDataFiles.RnaSeq/raw-counts")
 head(counts)
 
